@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.idea/
+*.db
+media/
+Vegetable_provider/venv/
+Vegetable_provider/media/
+Vegetable_provider/__pycache__/
